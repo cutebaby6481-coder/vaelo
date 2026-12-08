@@ -1,0 +1,46 @@
+.fa-solid,.fa-brands{display:inline-block;width:1em;height:1em;flex-shrink:0;vertical-align:-0.125em;background-color:currentColor;-webkit-mask-image:var(--fa);mask-image:var(--fa);-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;-webkit-mask-position:center;mask-position:center;-webkit-mask-size:contain;mask-size:contain}
+.fa-facebook-f{--fa:url("../icons/brands/facebook-f.svg")}
+.fa-telegram{--fa:url("../icons/brands/telegram.svg")}
+.fa-youtube{--fa:url("../icons/brands/youtube.svg")}
+.fa-arrow-up{--fa:url("../icons/solid/arrow-up.svg")}
+.fa-arrow-up-right-from-square{--fa:url("../icons/solid/arrow-up-right-from-square.svg")}
+.fa-arrows-up-down-left-right{--fa:url("../icons/solid/arrows-up-down-left-right.svg")}
+.fa-ban{--fa:url("../icons/solid/ban.svg")}
+.fa-bars{--fa:url("../icons/solid/bars.svg")}
+.fa-camera{--fa:url("../icons/solid/camera.svg")}
+.fa-check{--fa:url("../icons/solid/check.svg")}
+.fa-chevron-right{--fa:url("../icons/solid/chevron-right.svg")}
+.fa-circle-half-stroke{--fa:url("../icons/solid/circle-half-stroke.svg")}
+.fa-circle-info{--fa:url("../icons/solid/circle-info.svg")}
+.fa-circle-question{--fa:url("../icons/solid/circle-question.svg")}
+.fa-clock-rotate-left{--fa:url("../icons/solid/clock-rotate-left.svg")}
+.fa-cloud-moon{--fa:url("../icons/solid/cloud-moon.svg")}
+.fa-cloud-sun{--fa:url("../icons/solid/cloud-sun.svg")}
+.fa-code{--fa:url("../icons/solid/code.svg")}
+.fa-droplet{--fa:url("../icons/solid/droplet.svg")}
+.fa-envelope{--fa:url("../icons/solid/envelope.svg")}
+.fa-eye-slash{--fa:url("../icons/solid/eye-slash.svg")}
+.fa-fingerprint{--fa:url("../icons/solid/fingerprint.svg")}
+.fa-globe{--fa:url("../icons/solid/globe.svg")}
+.fa-image{--fa:url("../icons/solid/image.svg")}
+.fa-link{--fa:url("../icons/solid/link.svg")}
+.fa-magnifying-glass{--fa:url("../icons/solid/magnifying-glass.svg")}
+.fa-microphone{--fa:url("../icons/solid/microphone.svg")}
+.fa-mobile-screen{--fa:url("../icons/solid/mobile-screen.svg")}
+.fa-moon{--fa:url("../icons/solid/moon.svg")}
+.fa-palette{--fa:url("../icons/solid/palette.svg")}
+.fa-pen{--fa:url("../icons/solid/pen.svg")}
+.fa-plus{--fa:url("../icons/solid/plus.svg")}
+.fa-rotate-left{--fa:url("../icons/solid/rotate-left.svg")}
+.fa-shield-halved{--fa:url("../icons/solid/shield-halved.svg")}
+.fa-sun{--fa:url("../icons/solid/sun.svg")}
+.fa-trash{--fa:url("../icons/solid/trash.svg")}
+.fa-trash-can{--fa:url("../icons/solid/trash-can.svg")}
+.fa-user{--fa:url("../icons/solid/user.svg")}
+.fa-user-secret{--fa:url("../icons/solid/user-secret.svg")}
+.fa-wand-magic-sparkles{--fa:url("../icons/solid/wand-magic-sparkles.svg")}
+.fa-xmark{--fa:url("../icons/solid/xmark.svg")}
+.fa-arrow-left{--fa:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='black' d='M11.3 4.3 4.6 11H21v2H4.6l6.7 6.7-1.4 1.4L1.8 12l8.1-8.1z'/%3E%3C/svg%3E")}
+.fa-grid-2{--fa:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='black' d='M3 3h8v8H3zm10 0h8v8h-8zM3 13h8v8H3zm10 0h8v8h-8z'/%3E%3C/svg%3E")}
+.fa-ellipsis{--fa:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='black' d='M2 8h6v8H2zm7 0h6v8H9zm7 0h6v8h-6z'/%3E%3C/svg%3E")}
+.fa-eye{--fa:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='black' d='M12 5C6.5 5 2.4 8.6 1 12c1.4 3.4 5.5 7 11 7s9.6-3.6 11-7c-1.4-3.4-5.5-7-11-7zm0 11a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm0-6a2 2 0 1 0 0 4 2 2 0 0 0 0-4z'/%3E%3C/svg%3E")}
