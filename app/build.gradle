@@ -8,7 +8,7 @@ android {
     compileSdk 34
 
     defaultConfig {
-        applicationId 'com.ghost.browser'
+        applicationId 'com.vaelo.xzone'
         minSdk 26
         targetSdk 34
         versionCode 7
