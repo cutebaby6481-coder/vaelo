@@ -238,20 +238,11 @@ public final class Consistency {
         if ((!langs.isEmpty()) && !Intrinsics.areEqual(langs.get(0), lang)) {
             out.add("Language (" + lang + ") and the first of Languages (" + langs.get(0) + ") do not match");
         }
-        Iterable $this$firstOrNull$iv = Presets.INSTANCE.getCountries();
-        Iterator it3 = $this$firstOrNull$iv.iterator();
-        while (true) {
-            if (it3.hasNext()) {
-                Object element$iv = it3.next();
-                Presets.Country it4 = (Presets.Country) element$iv;
-                List langs2 = langs;
-                if (Intrinsics.areEqual(it4.getTz(), tz)) {
-                    obj = element$iv;
-                } else {
-                    langs = langs2;
-                }
-            } else {
-                obj = null;
+        obj = null;
+        for (Presets.Country it4 : Presets.INSTANCE.getCountries()) {
+            if (Intrinsics.areEqual(it4.getTz(), tz)) {
+                obj = it4;
+                break;
             }
         }
         Presets.Country country = (Presets.Country) obj;
@@ -320,4 +311,5 @@ public final class Consistency {
         }
         return out;
     }
-}
+                                  }
+                    
