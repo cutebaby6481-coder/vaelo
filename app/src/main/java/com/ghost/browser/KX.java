@@ -1,6 +1,9 @@
 package com.ghost.browser;
 
+import java.io.InputStream;
 import java.util.List;
+import org.json.JSONException;
+import org.json.JSONObject;
 import kotlin.collections.CollectionsKt;
 import kotlin.text.StringsKt;
 
@@ -28,4 +31,8 @@ final class KX {
         return sb.toString();
     }
     @SafeVarargs static <T> List<T> listOf(T... a) { return java.util.Arrays.asList(a); }
+    static JSONObject put(JSONObject o, String k, Object v) { try { return o.put(k, v); } catch (JSONException e) { throw new RuntimeException(e); } }
+    static JSONObject json(String s) { try { return new JSONObject(s); } catch (JSONException e) { throw new RuntimeException(e); } }
+    static JSONObject json(java.util.Map<?, ?> m) { return new JSONObject(m); }
+    static InputStream open(android.content.res.AssetManager am, String n) { try { return am.open(n); } catch (java.io.IOException e) { throw new RuntimeException(e); } }
 }
