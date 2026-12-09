@@ -45,14 +45,18 @@ public final class GhostBridge {
                     GhostBridge.ask$lambda$1$lambda$0(GhostBridge.this, origin, group, detail, result, latch);
                 }
             });
-            latch.await(120L, TimeUnit.SECONDS);
+            try {
+                latch.await(120L, TimeUnit.SECONDS);
+            } catch (InterruptedException e) {
+                Thread.currentThread().interrupt();
+            }
         }
         JSONObject o = new JSONObject();
-        o.put("mode", result.get());
-        o.put("v", new JSONObject(Store.get$default(this.store, null, 1, null)));
+        KX.put(o, "mode", result.get());
+        KX.put(o, "v", KX.json(Store.get$default(this.store, null, 1, null)));
         JSONObject cfg = new JSONObject();
-        cfg.put("worker", this.store.getWorkerPatch());
-        o.put("cfg", cfg);
+        KX.put(cfg, "worker", this.store.getWorkerPatch());
+        KX.put(o, "cfg", cfg);
         String jSONObject = o.toString();
         Intrinsics.checkNotNullExpressionValue(jSONObject, "toString(...)");
         return jSONObject;
