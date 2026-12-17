@@ -1,0 +1,55 @@
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.android'
+}
+
+android {
+    namespace 'com.ghost.browser'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'com.vaelo.browser'
+        minSdk 26
+        targetSdk 34
+        versionCode 7
+        versionName '5.6'
+    }
+
+    signingConfigs {
+        release {
+            def ksFile = System.getenv("VAELO_KEYSTORE_FILE")
+            if (ksFile != null && file(ksFile).exists()) {
+                storeFile file(ksFile)
+                storePassword System.getenv("VAELO_KEYSTORE_PASSWORD")
+                keyAlias System.getenv("VAELO_KEY_ALIAS")
+                keyPassword System.getenv("VAELO_KEY_PASSWORD")
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            // Same key every time a signed keystore is provided (see .github/workflows/build.yml),
+            // so updates install in place. Falls back to the debug key only when no keystore is set,
+            // e.g. a local test build -- that APK will NOT update-in-place over a release build.
+            def ksFile = System.getenv("VAELO_KEYSTORE_FILE")
+            signingConfig (ksFile != null && file(ksFile).exists()) ? signingConfigs.release : signingConfigs.debug
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    kotlinOptions { jvmTarget = '17' }
+
+    lint { abortOnError false }
+}
+
+dependencies {
+    implementation 'org.jetbrains.kotlin:kotlin-stdlib:1.9.24'
+    implementation 'org.jetbrains.kotlinx:kotlinx-coroutines-android:1.8.1'
+    implementation 'androidx.core:core-ktx:1.13.1'
+    implementation 'androidx.webkit:webkit:1.11.0'
+}
